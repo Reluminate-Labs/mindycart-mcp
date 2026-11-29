@@ -1,5 +1,7 @@
 # MindyCart MCP server
 
+[![MindyCart MCP connector](https://glama.ai/mcp/connectors/com.mindycart.mcp/mindy-cart/badges/score.svg)](https://glama.ai/mcp/connectors/com.mindycart.mcp/mindy-cart)
+
 **MindyCart is an AI meal planner for Walmart. Mindy plans your week of dinners to your exact preferences, then fills your Walmart grocery cart in about 3 to 5 minutes.**
 
 This is MindyCart's remote MCP server. Connect it to Claude, ChatGPT or another AI assistant, and plan your week of meals and your Walmart grocery list from the chat you already use.
