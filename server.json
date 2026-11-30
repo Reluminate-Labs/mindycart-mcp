@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.mindycart/mindycart",
   "title": "MindyCart",
-  "description": "AI meal planner for Walmart: plan the week's dinners and build your Walmart grocery cart.",
-  "version": "1.0.0",
+  "description": "AI meal planner for Walmart and Kroger: plan the week's dinners and fill your grocery cart.",
+  "version": "1.0.1",
   "websiteUrl": "https://mindycart.com/ai-assistants",
   "remotes": [
     {
